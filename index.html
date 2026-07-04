@@ -11,7 +11,9 @@
     <h1>AI Smart Support Assistant</h1>
     <div class="nav-links">
       <a href="index.html">Submit Ticket</a>
-      <a href="dashboard.html">Support Dashboard</a>
+      <a href="my-tickets.html">My Tickets</a>
+      <a href="profile.html">Profile</a>
+      <a href="#" onclick="logout()">Logout</a>
     </div>
   </nav>
 
@@ -23,16 +25,6 @@
       <div id="formAlert" class="alert"></div>
 
       <form id="ticketForm" onsubmit="submitTicket(event)">
-        <div class="form-group">
-          <label for="customer_name">Full Name</label>
-          <input type="text" id="customer_name" required placeholder="Arjun" />
-        </div>
-
-        <div class="form-group">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" required placeholder="arjun@example.com" />
-        </div>
-
         <div class="form-group">
           <label for="subject">Subject</label>
           <input type="text" id="subject" required placeholder="Payment Failed" />
@@ -49,5 +41,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script>requireAuth("customer");</script>
 </body>
 </html>

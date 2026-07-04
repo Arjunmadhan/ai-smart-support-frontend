@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Tickets</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1>AI Smart Support Assistant</h1>
+    <div class="nav-links">
+      <a href="index.html">Submit Ticket</a>
+      <a href="my-tickets.html">My Tickets</a>
+      <a href="profile.html">Profile</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </div>
+  </nav>
+
+  <div class="container wide">
+    <div class="card">
+      <h2>My Tickets</h2>
+      <p class="subtitle">Track the status of tickets you've submitted. Click a row to view AI analysis and replies.</p>
+      <table>
+        <thead>
+          <tr><th>Subject</th><th>Priority</th><th>Status</th><th>Submitted</th></tr>
+        </thead>
+        <tbody id="myTicketsBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    if (requireAuth("customer")) {
+      loadMyTickets();
+    }
+  </script>
+</body>
+</html>

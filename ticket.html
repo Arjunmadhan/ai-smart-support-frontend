@@ -10,19 +10,23 @@
   <nav class="navbar">
     <h1>AI Smart Support Assistant</h1>
     <div class="nav-links">
-      <a href="index.html">Submit Ticket</a>
-      <a href="dashboard.html">Support Dashboard</a>
+      <a href="profile.html">Profile</a>
+      <a href="#" onclick="logout()">Logout</a>
     </div>
   </nav>
 
   <div class="container">
-    <a href="dashboard.html" class="back-link">&larr; Back to Dashboard</a>
+    <a href="#" onclick="window.location.href = getRole() === 'admin' ? 'dashboard.html' : 'my-tickets.html'" class="back-link">&larr; Back</a>
     <div class="card" id="ticketContent">
       <p class="loading">Loading ticket...</p>
     </div>
   </div>
 
   <script src="script.js"></script>
-  <script>loadTicketDetail();</script>
+  <script>
+    if (requireAuth()) {
+      loadTicketDetail();
+    }
+  </script>
 </body>
 </html>

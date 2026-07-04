@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <h1>AI Smart Support Assistant</h1>
+    <div class="nav-links" id="navLinks"></div>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>My Profile</h2>
+      <p class="subtitle">View your account details and update your display name.</p>
+
+      <div id="formAlert" class="alert"></div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <p id="profileEmail" class="subtitle">Loading...</p>
+      </div>
+
+      <div class="form-group">
+        <label>Role</label>
+        <p><span id="profileRoleBadge" class="badge status-in-progress"></span></p>
+      </div>
+
+      <div class="form-group">
+        <label for="profileName">Display Name</label>
+        <input type="text" id="profileName" placeholder="Your name" />
+      </div>
+
+      <button class="btn gold" onclick="updateProfile()">Save Changes</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    if (requireAuth()) {
+      renderNavbar();
+      loadProfile();
+    }
+  </script>
+</body>
+</html>

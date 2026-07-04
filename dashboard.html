@@ -10,8 +10,9 @@
   <nav class="navbar">
     <h1>AI Smart Support Assistant</h1>
     <div class="nav-links">
-      <a href="index.html">Submit Ticket</a>
       <a href="dashboard.html">Support Dashboard</a>
+      <a href="profile.html">Profile</a>
+      <a href="#" onclick="logout()">Logout</a>
     </div>
   </nav>
 
@@ -41,6 +42,10 @@
   </div>
 
   <script src="script.js"></script>
-  <script>loadDashboard();</script>
+  <script>
+    if (requireAuth("admin")) {
+      loadDashboard();
+    }
+  </script>
 </body>
 </html>
