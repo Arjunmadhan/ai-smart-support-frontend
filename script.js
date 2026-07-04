@@ -7,7 +7,7 @@
   IMPORTANT: change API_BASE_URL if your backend runs on a different port.
 */
 
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://ai-smart-support-backend.onrender.com";
 
 // ---------------------------------------------------------------------------
 // Helper: show a temporary alert message (success/error) on any page
