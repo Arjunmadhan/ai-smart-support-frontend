@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ticket Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1>AI Smart Support Assistant</h1>
+    <div class="nav-links">
+      <a href="index.html">Submit Ticket</a>
+      <a href="dashboard.html">Support Dashboard</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <a href="dashboard.html" class="back-link">&larr; Back to Dashboard</a>
+    <div class="card" id="ticketContent">
+      <p class="loading">Loading ticket...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>loadTicketDetail();</script>
+</body>
+</html>

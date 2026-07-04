@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Submit a Support Ticket</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1>AI Smart Support Assistant</h1>
+    <div class="nav-links">
+      <a href="index.html">Submit Ticket</a>
+      <a href="dashboard.html">Support Dashboard</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>Submit a Support Ticket</h2>
+      <p class="subtitle">Describe your issue and our AI assistant will analyze it instantly.</p>
+
+      <div id="formAlert" class="alert"></div>
+
+      <form id="ticketForm" onsubmit="submitTicket(event)">
+        <div class="form-group">
+          <label for="customer_name">Full Name</label>
+          <input type="text" id="customer_name" required placeholder="Arjun" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="arjun@example.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" required placeholder="Payment Failed" />
+        </div>
+
+        <div class="form-group">
+          <label for="description">Describe your issue</label>
+          <textarea id="description" required placeholder="Yesterday I paid ₹500. Money was deducted but my order was not confirmed."></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn gold">Submit Ticket</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

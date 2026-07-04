@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Support Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1>AI Smart Support Assistant</h1>
+    <div class="nav-links">
+      <a href="index.html">Submit Ticket</a>
+      <a href="dashboard.html">Support Dashboard</a>
+    </div>
+  </nav>
+
+  <div class="container wide">
+    <div class="card">
+      <h2>Support Dashboard</h2>
+      <p class="subtitle">All submitted tickets, newest first. Click a row to view full details.</p>
+
+      <div id="loadingState" class="loading">Loading tickets...</div>
+      <div id="emptyState" class="empty-state" style="display:none;">No tickets yet.</div>
+
+      <table id="ticketsTable">
+        <thead>
+          <tr>
+            <th>Subject</th>
+            <th>Customer</th>
+            <th>Category</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Created</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="ticketsTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>loadDashboard();</script>
+</body>
+</html>
